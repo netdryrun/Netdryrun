@@ -33,7 +33,7 @@ jobs:
           artifact-name: published-frr-bgp
       - name: The tag the docs give still points at the pinned commit
         env:
-          PINNED: 61cd95de8b5446d6adf24deda43f9bfb6957ee20
+          PINNED: 50f611ed070f5ff8ba5e1d79212601a55312f251
         run: |
           got="$(git ls-remote https://github.com/netdryrun/Netdryrun "refs/tags/v$RELEASE^{}" | cut -f1)"
           test "$got" = "$PINNED" || { echo "::error::v$RELEASE points at ${got:-nothing}, the uses: lines pin $PINNED"; exit 1; }
