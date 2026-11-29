@@ -2,11 +2,15 @@
 
 Written by `scripts/release_gate.py` (see [RELEASING.md](../../RELEASING.md)). Do not edit by hand: rerun a layer, or record a decision in `accepted.json` or `review.md`.
 
-**READY TO PUBLISH**: every layer before publishing ran on the same clean commit; no BLOCKER failed or was skipped; every MAJOR passed or was accepted. Tag it, then run `after-publish` to clear it.
+**NOT CLEARED**: 1 BLOCKER check(s) failed.
 
-**Layers not run yet:**
+**BLOCKER failures:**
 
-- Layer 7: after-publish proof
+- after-publish/latest-github: the GitHub latest release is v0.4.3 (notes pasted, marked latest)
+
+**Other gaps:**
+
+- the after-publish layer ran on 50f611e, which is not an ancestor of the static layer's 5131718
 
 | Layer | Commit | Ran | Time | Result |
 |---|---|---|---|---|
@@ -15,7 +19,7 @@ Written by `scripts/release_gate.py` (see [RELEASING.md](../../RELEASING.md)). D
 | [Layer 4: mutation testing](#layer-4-mutation-testing) | `5131718752` | 2026-11-28 14:27:02 UTC | 193.5 min | 13 PASS |
 | [Layer 5: live matrix on the built package](#layer-5-live-matrix-on-the-built-package) | `5131718752` | 2026-11-28 17:41:54 UTC | 294.2 min | 3 ACCEPTED, 63 PASS |
 | [Layer 5b: acceptance from five angles](#layer-5b-acceptance-from-five-angles) | `5131718752` | 2026-11-28 22:39:14 UTC | 206.6 min | 46 PASS |
-| Layer 7: after-publish proof | | not run | | |
+| [Layer 7: after-publish proof](#layer-7-after-publish-proof) | `50f611ed07` | 2026-11-29 07:00:52 UTC | 4.4 min | 1 ACCEPTED, 1 FAIL, 17 PASS |
 
 ## Layer 1: static
 
@@ -902,6 +906,34 @@ Commit `51317187529b7bed72652238e5fdd8b9f0618036` on `HEAD`; 2026-11-28 22:39:14
 | angle 5: two isolated red-teamers on new cases, verified (releases/ACCEPTANCE-PROMPT.md) | BLOCKER | **PASS** | 0.0 s | Result: no open false pass |
 
 Every item, with its evidence: [acceptance.md](acceptance.md).
+
+## Layer 7: after-publish proof
+
+Commit `50f611ed070f5ff8ba5e1d79212601a55312f251` on `HEAD`; 2026-11-29 07:00:52 UTC; 4.4 min; Linux 6.18.58.1-microsoft-standard-WSL2 (x86_64); Python 3.10.12; --strict.
+
+Tools: uv 0.13.6 (x86_64-unknown-linux-gnu).
+
+| Check | Severity | Result | Time | Notes |
+|---|---|---|---|---|
+| PyPI serves netdryrun 0.4.3 | BLOCKER | **PASS** | 0.0 s | HTTP 200 |
+| pip install netdryrun==0.4.3 on Python 3.10: --version, validate, MCP handshake | BLOCKER | **PASS** | 15.4 s | MCP handshake OK |
+| uvx netdryrun@0.4.3 on Python 3.10: --version, MCP handshake | BLOCKER | **PASS** | 2.3 s | MCP handshake OK |
+| pip install netdryrun==0.4.3 on Python 3.11: --version, validate, MCP handshake | BLOCKER | **PASS** | 13.6 s | MCP handshake OK |
+| uvx netdryrun@0.4.3 on Python 3.11: --version, MCP handshake | BLOCKER | **PASS** | 2.6 s | MCP handshake OK |
+| pip install netdryrun==0.4.3 on Python 3.12: --version, validate, MCP handshake | BLOCKER | **PASS** | 12.8 s | MCP handshake OK |
+| uvx netdryrun@0.4.3 on Python 3.12: --version, MCP handshake | BLOCKER | **PASS** | 2.9 s | MCP handshake OK |
+| pip install netdryrun==0.4.3 on Python 3.13: --version, validate, MCP handshake | BLOCKER | **PASS** | 14.8 s | MCP handshake OK |
+| uvx netdryrun@0.4.3 on Python 3.13: --version, MCP handshake | BLOCKER | **PASS** | 3.5 s | MCP handshake OK |
+| pip install netdryrun==0.4.3 on Python 3.14: --version, validate, MCP handshake | BLOCKER | **PASS** | 15.5 s | MCP handshake OK |
+| uvx netdryrun@0.4.3 on Python 3.14: --version, MCP handshake | BLOCKER | **PASS** | 3.0 s | MCP handshake OK |
+| frr-bgp from PyPI: `PASSED: 11 passed, 0 failed`, exit 0, no lab left | BLOCKER | **PASS** | 2.8 min | exit 0 |
+| PyPI's latest netdryrun is 0.4.3 | BLOCKER | **PASS** | 0.0 s | PyPI latest: 0.4.3 |
+| the GitHub latest release is v0.4.3 (notes pasted, marked latest) | BLOCKER | **FAIL** | 0.0 s | failed in an earlier attempt on this commit (20261129T025111Z-50f611ed07-784.json); a FAIL stays: latest release: v0.4.3 |
+| main names 0.4.3: README status line, every netdryrun/Netdryrun@v ref, published-action.yml RELEASE | BLOCKER | **PASS** | 0.0 s | 43 places say 0.4.3 |
+| netdryrun.com names 0.4.3 (home page, llms.txt) | BLOCKER | **PASS** | 0.0 s | 5 mentions say 0.4.3 |
+| the MCP Registry's latest io.github.netdryrun/netdryrun is 0.4.3 | BLOCKER | **PASS** | 0.0 s | latest: 0.4.3; listed: 0.3.0, 0.3.1, 0.3.2, 0.3.3, 0.4.0, 0.4.1, 0.4.2, 0.4.3 |
+| every published surface names 0.4.3 and the released platforms (surfaces_agree.py published) | BLOCKER | **PASS** | 2.5 s | surfaces published: agree (version 0.4.3, platforms eos, frr, junos, nxos, routeros, sonic, srlinux) |
+| latest published-action.yml run | MAJOR | **ACCEPTED** | 0.0 s | gh is not installed (accepted: Read through the public GitHub API, no gh CLI on the release machine (GET /repos/netdryrun/Netdryrun/actions/runs/46217177563 and its jobs): Published release run 127 on eb29b06 (main, RELEASE 0.4.3, PINNED and uses pinned to the v0.4.3 commit 50f611e) completed with conclusion success, all 8 jobs green: action-passes, action-catches-bad-change, and install on Python 3.10 to 3.15. The run before it (8418557) failed on the missed PINNED line and eb29b06 fixed it. Same evidence route as 0.4.1 and 0.4.2. https://github.com/netdryrun/Netdryrun/actions/runs/46217177563) |
 
 ## Layer 6: independent review
 

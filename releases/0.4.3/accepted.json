@@ -1,5 +1,6 @@
 {
  "checks": {
+  "after-publish/published-action": "Read through the public GitHub API, no gh CLI on the release machine (GET /repos/netdryrun/Netdryrun/actions/runs/46217177563 and its jobs): Published release run 127 on eb29b06 (main, RELEASE 0.4.3, PINNED and uses pinned to the v0.4.3 commit 50f611e) completed with conclusion success, all 8 jobs green: action-passes, action-catches-bad-change, and install on Python 3.10 to 3.15. The run before it (8418557) failed on the missed PINNED line and eb29b06 fixed it. Same evidence route as 0.4.1 and 0.4.2. https://github.com/netdryrun/Netdryrun/actions/runs/46217177563",
   "static/loosening": {
    "reason": "Judged by the v0.4.2 judge against the published base. The only lines left are the one the historic record fastfix/historic/0.4.3.json waives (commit efae4fdafc, reviewed and owner-approved) and the lines the gate-naming and kind bridges drop for 0.4.3 against v0.4.2 (each named in the run). No unexplained FAIL/UNKNOWN -> PASS flip. Accepted by the owner on 2026-11-23. Fingerprint updated on b9ae577: the only change is the release_gate.py blob named in a gate-naming bridge line (715a7319217a), reviewed by adv-reprobridge.",
    "fingerprint": "21eb75032a397820"
