@@ -17,7 +17,7 @@ env:
   # (the commit the new tag points to) after each release; the `install` job fails when PyPI has a newer release.
   # The `pip install netdryrun...` lines in this file are the docs' lines, from PyPI and not hash-locked, on purpose:
   # they test what users type. Tools this workflow needs come from requirements/tools.txt with hashes.
-  RELEASE: "0.4.2"
+  RELEASE: "0.4.3"
 
 jobs:
   action-passes:
@@ -26,7 +26,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
       # The release the docs give (`@v0.4.1`), pinned by the commit that tag points to; the next step fails if the
       # tag ever points elsewhere, so this still tests exactly what users get. Not ./: never this checkout's code.
-      - uses: netdryrun/Netdryrun@61cd95de8b5446d6adf24deda43f9bfb6957ee20  # v0.4.2
+      - uses: netdryrun/Netdryrun@50f611ed070f5ff8ba5e1d79212601a55312f251  # v0.4.3
         id: ndr
         with:
           path: examples/frr-bgp
@@ -55,7 +55,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
       # The release the docs give (`@v0.4.1`), pinned by the commit that tag points to; the next step fails if the
       # tag ever points elsewhere, so this still tests exactly what users get. Not ./: never this checkout's code.
-      - uses: netdryrun/Netdryrun@61cd95de8b5446d6adf24deda43f9bfb6957ee20  # v0.4.2
+      - uses: netdryrun/Netdryrun@50f611ed070f5ff8ba5e1d79212601a55312f251  # v0.4.3
         id: ndr
         continue-on-error: true
         with:

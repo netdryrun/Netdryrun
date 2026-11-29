@@ -1,5 +1,5 @@
 ---
-date: 2026-11-23
+date: 2026-11-29
 slug: release-0.4.3
 title: "Netdryrun 0.4.3: false-pass fixes for Arista EOS, SR Linux EVPN and FRR"
 description: "0.4.3 fixes the two open cases of the 0.4.1 advisory, the node's own BGP aggregate on Arista EOS and FRR's import check at boot. Checks on FRR can now name a BGP-unnumbered session by its interface."
