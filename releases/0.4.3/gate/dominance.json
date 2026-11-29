@@ -1,0 +1,2094 @@
+{
+ "base": "61cd95de8b5446d6adf24deda43f9bfb6957ee20",
+ "candidate": "51317187529b7bed72652238e5fdd8b9f0618036",
+ "changed_drivers": [
+  "*",
+  "eos",
+  "frr",
+  "sonic",
+  "srlinux"
+ ],
+ "command_log_at_base": true,
+ "command_log_source": "gate",
+ "compared": {
+  "corpus": 48,
+  "fixtures": 2851
+ },
+ "flips": [
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_driver_false_pass::test_eos_vrf_missing_from_answer_raises",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_verdict_drivers::test_eos_routes_rules",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_redteam::test_driver_case_does_not_pass[RT-0016-eos-leak-received-not-selected]",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_redteam::test_driver_case_does_not_pass[RT-0025-eos-ospf6-never-matches]",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_redteam::test_driver_case_does_not_pass[RT-0037-eos-unmapped-route-type-passes-present-false]",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_drivers_harden_041::test_eos_mapped_route_types[bgpAggregate-aggregate]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_false_passes_041::test_eos_route_types[bgpAggregate-10.0.0.0/24-aggregate]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-agg.yml",
+   "case": "tests.test_verdict_drivers::test_eos_route_types[aggregate-aggregate]",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-nonbgp.yml",
+   "case": "tests.test_driver_false_pass::test_eos_existing_vrf_without_the_route_is_a_real_absence",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-nonbgp.yml",
+   "case": "tests.test_verdict_drivers::test_default_vrf_everywhere",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-nonbgp.yml",
+   "case": "tests.test_verdict_drivers::test_eos_routes_commands",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-nonbgp.yml",
+   "case": "tests.test_redteam::test_accepted_limits_are_published_and_still_behave_as_documented[RT-0056-eos-floating-static-not-selected]",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-eos-nonbgp.yml",
+   "case": "tests.test_redteam::test_accepted_limits_are_published_and_still_behave_as_documented[RT-0063-eos-ospf-default-behind-static]",
+   "drivers": [
+    "eos"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_acceptance_041::test_a_healthy_lab_is_not_stopped_by_the_watch",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_acceptance_041::test_a_node_container_that_dies_ends_the_run_at_once",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_bridge_a_ceos_node_or_an_unreadable_host_before_an_frr_node_never_ends_the_scan",
+   "drivers": [
+    "eos",
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_bridge_has_no_boot_log_to_read",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_clean_boot_still_passes",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_driver_set_in_the_file_decides_that_a_node_is_frr",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_node_whose_driver_is_unknown_is_read_too",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_plain_host_with_an_unknown_driver_is_not_an_error",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_rejected_line_on_any_frr_node_makes_the_run_an_error[False]",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_a_rejected_line_on_any_frr_node_makes_the_run_an_error[True]",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_an_applied_line_passes_the_run",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_an_frr_log_with_no_sign_of_a_config_load_is_an_error",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_an_unreadable_boot_log_is_an_error",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_an_unreadable_running_config_or_file_keeps_the_error_and_says_why[conf]",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_an_unreadable_running_config_or_file_keeps_the_error_and_says_why[running]",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_an_unreadable_running_config_without_a_reason_says_so",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_no_running_config_is_read_without_a_failure_to_communicate",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_only_frr_nodes_are_read",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_only_the_daemons_that_answered_failure_to_communicate_are_read",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_the_error_names_every_node_and_every_line_exactly",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_frr_config_load::test_the_reason_keeps_the_last_200_characters",
+   "drivers": [
+    "frr"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_mgmt::test_run_ends_with_an_error_when_a_route_out_appears",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_mgmt::test_run_records_a_route_deleted_again",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_mgmt::test_run_refuses_a_routing_node_whose_route_isnt_handled",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_mgmt::test_run_removes_the_route_after_setup_and_before_the_first_check",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_clean_cleanup_says_it_destroys_and_warns_of_nothing",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_cleanup_that_raises_is_warned",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_failed_cleanup_is_warned_with_its_output[1--xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy-yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_failed_cleanup_is_warned_with_its_output[1-out-err-err]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_failed_cleanup_is_warned_with_its_output[2-out--out]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_kept_lab_says_how_to_destroy_it",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_scenario_that_does_not_recover_says_later_ones_are_skipped",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_a_signal_during_cleanup_is_honoured_and_named",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_run_hands_its_driver_overrides_to_the_scenarios",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_run_reads_the_sr_linux_load_on_a_lab_it_deployed",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_mutants::test_the_last_scenario_not_recovering_skips_nothing",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_robustness::test_negative_check_waits_for_every_bgp_session_on_its_node",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_robustness::test_scenario_positive_cannot_pass_on_pre_fault_state[0.0]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_robustness::test_scenario_positive_cannot_pass_on_pre_fault_state[10.0]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_runner_robustness::test_scenario_waits_for_the_fault_to_show_in_bgp",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_bgp_node_with_no_neighbors_at_the_cap_fails_its_post_convergence_checks",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_bgp_node_with_no_neighbors_beside_a_working_node_is_a_failure",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_check_that_failed_in_a_never_left_scenario_stays_failed_exit_1",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_driver_that_cannot_verify_the_load_says_so",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_lab_that_never_reached_a_testable_state_is_inconclusive_with_scenarios_too",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_leak_slowed_by_a_peers_advertisement_interval_is_still_seen",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_node_without_bgp_checks_is_still_released_at_the_cap",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_real_failure_beside_a_never_left_scenario_stays_failed",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_rejected_config_line_makes_the_run_an_error_never_a_pass",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_run_whose_only_failures_never_left_is_inconclusive_exit_3",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_a_scenario_without_injected_routes_still_streams_as_it_goes",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_agent_eval_t10_bgpd_off_everywhere_is_inconclusive_not_an_error",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_bgp_route_attribute_is_not_judged_on_a_temporary_best_path",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_checks_wait_on_the_runner_clock",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_cleanup_trouble_never_hides_the_results",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_deploy_setup_and_destroy",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_drivers_get_the_configured_override",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_each_kind_of_bgp_check_marks_its_node_as_running_bgp[bgp_prefixes]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_each_kind_of_bgp_check_marks_its_node_as_running_bgp[bgp_route]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_each_kind_of_bgp_check_marks_its_node_as_running_bgp[bgp_session]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_each_kind_of_bgp_check_marks_its_node_as_running_bgp[route-protocol-bgp]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_gate_uses_positive_results_to_skip_dead_nodes",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_gate_warning_when_a_node_never_answers",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_good_settle_and_hold[0.0]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_good_settle_and_hold[0]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_good_settle_and_hold[1000000000.0]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_hold_is_passed_to_the_post_convergence_checks",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_inject_routes_needs_an_frr_node",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_interrupted_by_sigterm",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_keep_leaves_the_lab_and_never_registers_it",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_keep_on_failure[False-0]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_keep_on_failure[True-1]",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_keep_on_failure_does_not_apply_to_an_interrupted_run",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_later_scenarios_are_skipped_when_the_network_does_not_recover",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_negative_checks_run_after_convergence_and_hold",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_no_deploy_means_no_setup_and_no_destroy",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_no_signal_during_cleanup_after_an_interrupt",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_node_that_never_reports_bgp_neighbors_is_released_at_the_cap_with_a_warning",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_node_without_bgp_neighbors_yet_is_not_converged",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_not_converged_checks_are_reported_once_and_not_held",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_only_passing_positive_checks_must_recover",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_positive_check_passes_on_two_samples_and_is_not_held",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_post_convergence_check_is_not_judged_on_two_early_samples",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_recovered_network_adds_nothing",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_report_started",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_results_of_every_phase_are_kept",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_run_defaults_settle_and_hold_10s",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_run_scenario_gate_ignores_sessions_a_top_level_check_expects_down",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_scenario_drivers_built_mid_scenario_get_their_override",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_scenario_recovery_is_checked",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_scenario_results_are_reported",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_scenarios_on_nodes_that_gave_state_still_run_after_an_unready_main_phase",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_settle_waits_at_least_30s_when_nothing_proved_convergence",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_short_advertisement_intervals_leave_the_windows_alone",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_signal_during_cleanup_is_raised_after_it",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_the_console_never_streams_a_pass_that_turns_inconclusive",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_the_no_neighbors_result_is_a_complete_failed_result",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_the_report_names_each_nodes_image_digest_and_nos_version",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-frr-importchk.yml",
+   "case": "tests.test_verdict_runner::test_unreadable_snapshot_after_a_readable_failure_is_still_an_error",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "verdict",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-gate.yml",
+   "case": "scripts/fastfix_gate.py@a035930cfb1f",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "gate",
+   "source": "gate",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-gate.yml",
+   "case": "scripts/release_gate.py@715a7319217a",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "gate",
+   "source": "gate",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-gate.yml",
+   "case": "scripts/fastfix_cmdlog.py@f8d93ecbe443",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "gate",
+   "source": "gate",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-gate.yml",
+   "case": "tests/fakes.py@9daf357ee940",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "gate",
+   "source": "gate",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-rest.yml",
+   "case": "scripts/surfaces_agree.py@15990540b1e6",
+   "drivers": [],
+   "from": "FAIL",
+   "kind": "gate",
+   "source": "gate",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-rest.yml",
+   "case": "tests.oracles.FP-042-UNNSESS.test_oracle_fp_042_unnsess::test_every_unnumbered_neighbor_is_recorded_or_a_named_gap",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_redteam::test_accepted_limits_are_published_and_still_behave_as_documented[RT-0058-srl-evpn-bgp-route-absent]",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_verdict_drivers::test_srl_bgp_paths_commands",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_verdict_drivers::test_srl_evidence_is_kept_everywhere",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_verdict_drivers::test_srl_local_pref_from_the_neighbor",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_verdict_drivers::test_srl_routes",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_driver_false_pass::test_srl_existing_network_instance_without_the_route_is_a_real_absence",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-srl-evpn.yml",
+   "case": "tests.test_driver_false_pass::test_srl_unknown_network_instance_raises_instead_of_no_routes",
+   "drivers": [
+    "srlinux"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.oracles.FP-042-UNNSESS.test_oracle_fp_042_unnsess::test_a_169_254_link_is_numbered_and_guarded",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.oracles.FP-042-UNNSESS.test_oracle_fp_042_unnsess::test_a_point_to_point_address_is_its_subnet_or_a_gap",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.oracles.FP-042-FRR102.test_oracle_fp_042_frr102::test_record_writes_both_prefixes_without_a_gap",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.oracles.FP-042-UNNUMBERED.test_oracle_fp_042_unnumbered::test_unnumbered_fabric_link_is_named_not_a_gap",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.test_oracle_guards_fp_042_unnsess::test_an_ordinary_address_still_reads_as_its_subnet",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.test_oracle_guards_fp_042_unnsess::test_the_numbered_lan_keeps_its_guard",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  },
+  {
+   "allowed_by": "fastfix/allow/0.4.3-unnsess-newread.yml",
+   "case": "tests.test_oracle_guards_fp_042_unnsess::test_the_unnumbered_link_is_still_named_and_unguarded",
+   "drivers": [
+    "*"
+   ],
+   "from": "FAIL",
+   "kind": "new-read",
+   "source": "fixtures",
+   "to": "PASS"
+  }
+ ],
+ "new_read_entries": [
+  {
+   "case": "tests.test_driver_false_pass::test_eos_vrf_missing_from_answer_raises",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-agg.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_eos_routes_rules",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-agg.yml"
+  },
+  {
+   "case": "tests.test_redteam::test_driver_case_does_not_pass[RT-0016-eos-leak-received-not-selected]",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-agg.yml"
+  },
+  {
+   "case": "tests.test_redteam::test_driver_case_does_not_pass[RT-0025-eos-ospf6-never-matches]",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-agg.yml"
+  },
+  {
+   "case": "tests.test_redteam::test_driver_case_does_not_pass[RT-0037-eos-unmapped-route-type-passes-present-false]",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-agg.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_eos_route_types[aggregate-aggregate]",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-agg.yml"
+  },
+  {
+   "case": "tests.test_driver_false_pass::test_eos_existing_vrf_without_the_route_is_a_real_absence",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-nonbgp.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_default_vrf_everywhere",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-nonbgp.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_eos_routes_commands",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-nonbgp.yml"
+  },
+  {
+   "case": "tests.test_redteam::test_accepted_limits_are_published_and_still_behave_as_documented[RT-0056-eos-floating-static-not-selected]",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-nonbgp.yml"
+  },
+  {
+   "case": "tests.test_redteam::test_accepted_limits_are_published_and_still_behave_as_documented[RT-0063-eos-ospf-default-behind-static]",
+   "drivers": [
+    "eos"
+   ],
+   "file": "fastfix/allow/0.4.3-eos-nonbgp.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_bridge_a_ceos_node_or_an_unreadable_host_before_an_frr_node_never_ends_the_scan",
+   "drivers": [
+    "eos",
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_bridge_has_no_boot_log_to_read",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_clean_boot_still_passes",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_driver_set_in_the_file_decides_that_a_node_is_frr",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_node_whose_driver_is_unknown_is_read_too",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_plain_host_with_an_unknown_driver_is_not_an_error",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_rejected_line_on_any_frr_node_makes_the_run_an_error[False]",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_a_rejected_line_on_any_frr_node_makes_the_run_an_error[True]",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_an_applied_line_passes_the_run",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_an_frr_log_with_no_sign_of_a_config_load_is_an_error",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_an_unreadable_boot_log_is_an_error",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_an_unreadable_running_config_or_file_keeps_the_error_and_says_why[conf]",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_an_unreadable_running_config_or_file_keeps_the_error_and_says_why[running]",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_an_unreadable_running_config_without_a_reason_says_so",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_no_running_config_is_read_without_a_failure_to_communicate",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_only_frr_nodes_are_read",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_only_the_daemons_that_answered_failure_to_communicate_are_read",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_the_error_names_every_node_and_every_line_exactly",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_frr_config_load::test_the_reason_keeps_the_last_200_characters",
+   "drivers": [
+    "frr"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_mgmt::test_run_refuses_a_routing_node_whose_route_isnt_handled",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.test_runner_mutants::test_run_reads_the_sr_linux_load_on_a_lab_it_deployed",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-frr-importchk.yml"
+  },
+  {
+   "case": "tests.oracles.FP-042-UNNSESS.test_oracle_fp_042_unnsess::test_every_unnumbered_neighbor_is_recorded_or_a_named_gap",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-rest.yml"
+  },
+  {
+   "case": "tests.test_redteam::test_accepted_limits_are_published_and_still_behave_as_documented[RT-0058-srl-evpn-bgp-route-absent]",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_srl_bgp_paths_commands",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_srl_evidence_is_kept_everywhere",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_srl_local_pref_from_the_neighbor",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.test_verdict_drivers::test_srl_routes",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.test_driver_false_pass::test_srl_existing_network_instance_without_the_route_is_a_real_absence",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.test_driver_false_pass::test_srl_unknown_network_instance_raises_instead_of_no_routes",
+   "drivers": [
+    "srlinux"
+   ],
+   "file": "fastfix/allow/0.4.3-srl-evpn.yml"
+  },
+  {
+   "case": "tests.oracles.FP-042-UNNSESS.test_oracle_fp_042_unnsess::test_a_169_254_link_is_numbered_and_guarded",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  },
+  {
+   "case": "tests.oracles.FP-042-UNNSESS.test_oracle_fp_042_unnsess::test_a_point_to_point_address_is_its_subnet_or_a_gap",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  },
+  {
+   "case": "tests.oracles.FP-042-FRR102.test_oracle_fp_042_frr102::test_record_writes_both_prefixes_without_a_gap",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  },
+  {
+   "case": "tests.oracles.FP-042-UNNUMBERED.test_oracle_fp_042_unnumbered::test_unnumbered_fabric_link_is_named_not_a_gap",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  },
+  {
+   "case": "tests.test_oracle_guards_fp_042_unnsess::test_an_ordinary_address_still_reads_as_its_subnet",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  },
+  {
+   "case": "tests.test_oracle_guards_fp_042_unnsess::test_the_numbered_lan_keeps_its_guard",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  },
+  {
+   "case": "tests.test_oracle_guards_fp_042_unnsess::test_the_unnumbered_link_is_still_named_and_unguarded",
+   "drivers": [
+    "*"
+   ],
+   "file": "fastfix/allow/0.4.3-unnsess-newread.yml"
+  }
+ ],
+ "problems": [
+  "efae4fdafc has no Session: trailer, so the allowlist's independence can't be shown"
+ ],
+ "skipped_at_base": [
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[README.md:150]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/add.md:16]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/ai-agents.md:233]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/batfish.md:21]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/github-action.md:104]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/github-action.md:125]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/github-action.md:13]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/github-action.md:146]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/github-action.md:71]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/github-action.md:89]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/agent-pr.md:12]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/first-pr.md:34]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/frr-ci.md:180]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/frr-ci.md:25]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/sonic-ci.md:157]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/sonic-ci.md:28]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/guides/your-lab.md:140]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/index.md:115]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1221]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:124]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1274]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1298]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1318]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1353]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1397]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1455]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1473]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1488]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1509]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1530]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:1819]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:2715]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:2775]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:2930]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:3013]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:3142]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:3195]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:322]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:3286]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4109]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4131]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4152]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4165]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4177]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4188]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4200]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4217]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:4307]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:5217]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/llms-full.txt:887]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/recipes.md:124]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/recipes.md:177]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/recipes.md:201]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/recipes.md:221]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/recipes.md:256]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/junos.md:17]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:114]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:135]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:148]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:160]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:171]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:183]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:200]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/reference/verify.md:92]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  },
+  {
+   "case": "tests.test_config_strict::test_every_docs_snippet_validates[website/docs/tutorial.md:453]",
+   "origin": "known_false_passes",
+   "reason": "not a netdryrun.yml snippet",
+   "same_at_candidate": true,
+   "target": "tests/test_config_strict.py"
+  }
+ ]
+}
