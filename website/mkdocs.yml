@@ -27,7 +27,7 @@ theme:
     - toc.follow
 
   # --- Brand ------------------------------------------------------------------
-  # Navy #041334 (from the wordmark) + electric cyan accent (#0E7490 light, #22D3EE dark).
+  # Navy #041334 (from the wordmark) + bright blue accent (#1D4ED8 light, #60A5FA dark).
   # Green/amber/red stay reserved for pass/warning/fail. Colors are set in stylesheets/brand.css.
   logo: assets/netdryrun-wordmark-white-tm.svg
   favicon: assets/favicon.svg
