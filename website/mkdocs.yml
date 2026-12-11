@@ -26,7 +26,7 @@ theme:
     - toc.follow
 
   # --- Brand ------------------------------------------------------------------
-  # Navy #041334 header (from the wordmark); familiar web blues elsewhere (#1A73E8 light, #8AB4F8 dark).
+  # Navy #041334 (from the wordmark) + dark-blue accent (#1F3A68 light, #9DB4D6 dark).
   # Green/amber/red stay reserved for pass/warning/fail. Colors are set in stylesheets/brand.css.
   logo: assets/netdryrun-wordmark-white-tm.svg
   favicon: assets/favicon.svg
