@@ -1,12 +1,12 @@
-/* Netdryrun brand: navy #041334 + electric cyan (#0891B2 on light, #22D3EE on dark).
+/* Netdryrun brand: navy #041334 + electric cyan (#0E7490 on light, #22D3EE on dark).
    Status colours are reserved for status: green = pass, amber/orange = warning or inconclusive, red = fail. */
 :root {
   --md-primary-fg-color: #041334;
   --md-primary-fg-color--light: #1b2a4a;
   --md-primary-fg-color--dark: #020a1c;
   --md-primary-bg-color: #ffffff;
-  --md-accent-fg-color: #0891b2;
-  --md-accent-fg-color--transparent: rgba(8, 145, 178, 0.12);
+  --md-accent-fg-color: #0e7490;  /* white on it 5.4:1, it on white 5.4:1 (AA) */
+  --md-accent-fg-color--transparent: rgba(14, 116, 144, 0.12);
 }
 
 [data-md-color-scheme="default"] {
@@ -50,6 +50,7 @@
 /* Demo video: full content width, poster until play; captions are burned in */
 .ndr-video { margin: 1.2em 0 1.6em; }
 .ndr-video video { display: block; width: 100%; height: auto; border-radius: 8px; background: #041334; }
+.ndr-video video a { color: #67e8f9; }  /* fallback link sits on the navy video panel */
 .ndr-video figcaption { font-size: 0.7rem; color: var(--md-default-fg-color--light); margin-top: 0.5em; text-align: left; max-width: none; }
 
 /* Buttons in a row wrap onto separate lines on narrow screens: keep a gap between them, so each reads as its own button */
