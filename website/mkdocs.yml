@@ -9,7 +9,7 @@ copyright: 'Netdryrun™ is open source under the Apache-2.0 license. Netdryrun 
 
 repo_url: https://github.com/netdryrun/Netdryrun
 repo_name: netdryrun/Netdryrun
-edit_uri: edit/main/website/docs/
+edit_uri: ""   # no edit or view buttons on the public site
 
 theme:
   name: material
@@ -18,7 +18,6 @@ theme:
   features:
     # navigation.instant stays off on purpose: every page is plain HTML for crawlers.
     - content.code.copy
-    - content.action.edit
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -98,7 +97,7 @@ markdown_extensions:
   - def_list
   - tables
   - toc:
-      permalink: true
+      permalink: false   # no pilcrow next to headings; heading ids stay, so deep links still work
   - pymdownx.details
   - pymdownx.highlight:
       anchor_linenums: true
