@@ -27,8 +27,8 @@ theme:
     - toc.follow
 
   # --- Brand ------------------------------------------------------------------
-  # Navy #041334 (from the wordmark) + amber #F59E0B accent ("dry run, not live").
-  # Red/green stay reserved for pass/fail. Colors are set in stylesheets/brand.css.
+  # Navy #041334 (from the wordmark) + electric cyan accent (#0891B2 light, #22D3EE dark).
+  # Green/amber/red stay reserved for pass/warning/fail. Colors are set in stylesheets/brand.css.
   logo: assets/netdryrun-wordmark-white-tm.svg
   favicon: assets/favicon.svg
   palette:
