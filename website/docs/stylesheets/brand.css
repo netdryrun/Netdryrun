@@ -1,25 +1,114 @@
-/* Netdryrun brand: navy #041334 + bright blue (#1D4ED8 on light, #60A5FA on dark).
+/* Netdryrun brand: navy #041334 header (from the wordmark); everything else follows the familiar web conventions
+   people already know from the big search and docs sites: blue accents (light: #1A73E8, links #1A0DAB, hover
+   #174EA6; dark: #8AB4F8, hover #AECBFA), near-black #202124 text with grey #5F6368 secondary text, hairline
+   #DADCE0 borders, soft elevation shadows instead of coloured outlines, pill buttons and a pill search box,
+   a pale blue text selection and thin grey scrollbars. Roboto (Apache-2.0, self-hosted by the privacy plugin)
+   is the theme's own default font.
    Status colours are reserved for status: green = pass, amber/orange = warning or inconclusive, red = fail. */
 :root {
   --md-primary-fg-color: #041334;
   --md-primary-fg-color--light: #1b2a4a;
   --md-primary-fg-color--dark: #020a1c;
   --md-primary-bg-color: #ffffff;
-  --md-accent-fg-color: #1d4ed8;  /* white on it 6.7:1, it on white 6.7:1 (AA), the same blue as links */
-  --md-accent-fg-color--transparent: rgba(29, 78, 216, 0.12);
+  --md-accent-fg-color: #1a73e8;  /* white on it 4.5:1, it on white 4.5:1 (AA) */
+  --md-accent-fg-color--transparent: rgba(26, 115, 232, 0.12);
+  --ndr-blue: #1a73e8;
+  --ndr-blue-hover: #1765cc;
+  --ndr-blue-tint: #e8f0fe;        /* pale blue fill: active nav item, hover wash */
+  --ndr-on-blue: #ffffff;
+  --ndr-border: #dadce0;
+  --ndr-surface: #f8f9fa;          /* table heads, footer */
+  --ndr-selection-bg: #d2e3fc;
+  --ndr-scroll-thumb: #dadce0;
+  --ndr-scroll-thumb-hover: #bdc1c6;
+  --ndr-elev-1: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+  --ndr-elev-2: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 2px 6px 2px rgba(60, 64, 67, 0.15);
 }
 
 [data-md-color-scheme="default"] {
-  --md-typeset-a-color: #1d4ed8;
+  --md-default-fg-color: #202124;           /* 16:1 on white */
+  --md-default-fg-color--light: #5f6368;    /* 6.3:1 on white */
+  --md-default-fg-color--lighter: #80868b;
+  --md-default-fg-color--lightest: #e8eaed;
+  --md-typeset-a-color: #1a0dab;            /* 11:1 on white */
+  --md-code-bg-color: #f1f3f4;
+  --md-typeset-table-color: #dadce0;
+  --md-footer-bg-color: #f8f9fa;
+  --md-footer-bg-color--dark: #f1f3f4;
+  --md-footer-fg-color: #202124;
+  --md-footer-fg-color--light: #5f6368;     /* 5.7:1 on #f1f3f4 */
+  --md-footer-fg-color--lighter: #5f6368;
 }
+[data-md-color-scheme="default"] .md-typeset a:hover { color: #174ea6; }
 
+/* Dark: the neutral charcoal of the big sites' dark modes, light grey text, light blue accents */
 [data-md-color-scheme="slate"] {
-  --md-hue: 222;
-  --md-default-bg-color: #0a1428;
-  --md-typeset-a-color: #60a5fa;
-  --md-accent-fg-color: #60a5fa;
-  --md-accent-fg-color--transparent: rgba(96, 165, 250, 0.16);
+  --md-default-bg-color: #202124;
+  --md-default-bg-color--light: rgba(32, 33, 36, 0.54);
+  --md-default-fg-color: #e8eaed;           /* 13:1 on #202124 */
+  --md-default-fg-color--light: #9aa0a6;    /* 6:1 on #202124 */
+  --md-default-fg-color--lighter: #80868b;
+  --md-default-fg-color--lightest: #3c4043;
+  --md-typeset-color: #e8eaed;
+  --md-typeset-a-color: #8ab4f8;            /* 8:1 on #202124 */
+  --md-code-bg-color: #303134;
+  --md-code-fg-color: #e8eaed;
+  --md-typeset-table-color: #3c4043;
+  --md-footer-bg-color: #171717;
+  --md-footer-bg-color--dark: #121212;
+  --md-footer-fg-color: #e8eaed;
+  --md-footer-fg-color--light: #bdc1c6;
+  --md-footer-fg-color--lighter: #9aa0a6;
+  --md-accent-fg-color: #8ab4f8;
+  --md-accent-fg-color--transparent: rgba(138, 180, 248, 0.16);
+  --ndr-blue: #8ab4f8;
+  --ndr-blue-hover: #aecbfa;
+  --ndr-blue-tint: rgba(138, 180, 248, 0.16);
+  --ndr-on-blue: #202124;
+  --ndr-border: #5f6368;
+  --ndr-surface: #303134;
+  --ndr-selection-bg: rgba(138, 180, 248, 0.35);
+  --ndr-scroll-thumb: #5f6368;
+  --ndr-scroll-thumb-hover: #80868b;
+  --ndr-elev-1: 0 1px 2px 0 rgba(0, 0, 0, 0.6), 0 1px 3px 1px rgba(0, 0, 0, 0.3);
+  --ndr-elev-2: 0 1px 3px 0 rgba(0, 0, 0, 0.6), 0 4px 8px 3px rgba(0, 0, 0, 0.3);
 }
+[data-md-color-scheme="slate"] .md-typeset a:hover { color: #aecbfa; }
+
+/* Links: no underline at rest, underline on hover (buttons, cards' own frames and heading anchors excluded) */
+.md-typeset a:not(.md-button):hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+/* Text selection: pale blue behind the text, the text keeps its own colour */
+::selection { background: var(--ndr-selection-bg); color: inherit; }
+
+/* Scrollbars: thin grey thumb on a clear track, darker on hover (Firefox and Chromium/WebKit) */
+html, .md-sidebar__scrollwrap, .md-search__scrollwrap, .md-typeset pre > code, .md-typeset__table {
+  scrollbar-width: thin; scrollbar-color: var(--ndr-scroll-thumb) transparent;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--ndr-scroll-thumb); border-radius: 8px; border: 2px solid transparent; background-clip: padding-box; }
+::-webkit-scrollbar-thumb:hover { background: var(--ndr-scroll-thumb-hover); background-clip: padding-box; }
+
+/* Search: a pill box; open, it joins its results panel (rounded top, rounded bottom), lifted by a soft shadow */
+.md-search__input { caret-color: var(--md-accent-fg-color); }
+@media screen and (min-width: 60em) {
+  .md-search__form { border-radius: 1.2rem; }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__form { border-radius: 1.2rem 1.2rem 0 0; box-shadow: var(--ndr-elev-1); }
+  [data-md-toggle="search"]:checked ~ .md-header .md-search__output { border-radius: 0 0 1.2rem 1.2rem; box-shadow: var(--ndr-elev-2); overflow: hidden; }
+  .md-search__input { padding-left: 2.6rem; }
+}
+.md-search-result__link:hover, .md-search-result__link:focus { background-color: var(--ndr-blue-tint); }
+
+/* Navigation: the current page gets a pale blue pill and blue text, like a docs side menu */
+.md-nav__link--active { color: var(--ndr-blue) !important; font-weight: 500; }
+@media screen and (min-width: 76.25em) {
+  .md-sidebar--primary .md-nav__item > .md-nav__link--active {
+    background: var(--ndr-blue-tint); border-radius: 999px; box-shadow: 0 0 0 0.25rem var(--ndr-blue-tint);
+  }
+}
+.md-nav__link:hover, .md-nav__link:focus { color: var(--ndr-blue); }
+.md-nav__link--passed { color: var(--md-default-fg-color--light); }
 
 /* The header logo is a wordmark, not a square icon: give it room */
 .md-header__button.md-logo img {
@@ -50,37 +139,39 @@
 /* Demo video: full content width, poster until play; captions are burned in */
 .ndr-video { margin: 1.2em 0 1.6em; }
 .ndr-video video { display: block; width: 100%; height: auto; border-radius: 8px; background: #041334; }
-.ndr-video video a { color: #93c5fd; }  /* fallback link sits on the navy video panel */
+.ndr-video video a { color: #aecbfa; }  /* fallback link sits on the navy video panel */
 .ndr-video figcaption { font-size: 0.7rem; color: var(--md-default-fg-color--light); margin-top: 0.5em; text-align: left; max-width: none; }
 
 /* Buttons in a row wrap onto separate lines on narrow screens: keep a gap between them, so each reads as its own button */
 .md-typeset .md-button { margin: 0 0.3rem 0.6rem 0; }
 
 /* ---------------------------------------------------------------------------------------------------------
-   Type, buttons and components. Calm and specific: one accent (blue), navy for weight, no gradients.
+   Type, buttons and components. One accent (blue), navy only in the header, no gradients.
    --------------------------------------------------------------------------------------------------------- */
 
 /* Headings: the theme's default h1 is light grey at weight 300, which reads faint next to a dark header */
-.md-typeset h1 { font-weight: 700; color: var(--md-default-fg-color); letter-spacing: -0.02em; line-height: 1.2; }
-.md-typeset h2 { font-weight: 650; letter-spacing: -0.01em; margin-top: 2em; }
-.md-typeset h3 { font-weight: 600; }
+.md-typeset h1 { font-weight: 500; color: var(--md-default-fg-color); letter-spacing: -0.01em; line-height: 1.2; }
+.md-typeset h2 { font-weight: 500; margin-top: 2em; }
+.md-typeset h3 { font-weight: 500; }
 
-/* Buttons: compact, rounded, the same family in light and dark. In dark mode the theme drew navy on navy,
-   so the outlined buttons were invisible; there the primary turns blue and the others get a light outline. */
-.md-typeset .md-button { border-radius: 0.4rem; padding: 0.5em 1.1em; font-size: 0.8rem; border-width: 1.5px; }
-.md-typeset .md-button:focus, .md-typeset .md-button:hover { border-color: var(--md-accent-fg-color); }
-.md-typeset .md-button--primary:focus, .md-typeset .md-button--primary:hover {
-  background-color: var(--md-primary-fg-color--light); border-color: var(--md-accent-fg-color); color: #fff;
+/* Buttons: pills. Filled blue for the main action, hairline grey outline with blue text for the rest;
+   hover adds a faint blue wash (outlined) or a small shadow (filled). Same shape in light and dark. */
+.md-typeset .md-button {
+  border-radius: 999px; padding: 0.55em 1.4em; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.01em;
+  border: 1px solid var(--ndr-border); color: var(--ndr-blue); background-color: transparent;
+  transition: background-color 120ms, box-shadow 120ms, border-color 120ms;
 }
-[data-md-color-scheme="slate"] .md-typeset .md-button { color: #e6ebf5; border-color: rgba(230, 235, 245, 0.45); }
-[data-md-color-scheme="slate"] .md-typeset .md-button:hover,
-[data-md-color-scheme="slate"] .md-typeset .md-button:focus { color: #93c5fd; border-color: #93c5fd; }
-[data-md-color-scheme="slate"] .md-typeset .md-button--primary { background-color: #60a5fa; border-color: #60a5fa; color: #041334; }
-[data-md-color-scheme="slate"] .md-typeset .md-button--primary:hover,
-[data-md-color-scheme="slate"] .md-typeset .md-button--primary:focus { background-color: #93c5fd; border-color: #93c5fd; color: #041334; }
+.md-typeset .md-button:hover, .md-typeset .md-button:focus {
+  background-color: var(--ndr-blue-tint); border-color: var(--ndr-border); color: var(--ndr-blue);
+}
+.md-typeset .md-button--primary { background-color: var(--ndr-blue); border-color: var(--ndr-blue); color: var(--ndr-on-blue); }
+.md-typeset .md-button--primary:hover, .md-typeset .md-button--primary:focus {
+  background-color: var(--ndr-blue-hover); border-color: var(--ndr-blue-hover); color: var(--ndr-on-blue); box-shadow: var(--ndr-elev-1);
+}
 
-/* Keyboard focus is always visible */
-.md-typeset a:focus-visible, .md-typeset .md-button:focus-visible, .md-typeset summary:focus-visible {
+/* Keyboard focus is always visible: a 2 px blue ring with a small gap */
+.md-typeset a:focus-visible, .md-typeset .md-button:focus-visible, .md-typeset summary:focus-visible,
+.md-nav__link:focus-visible, .md-header__button:focus-visible, .md-search__input:focus-visible {
   outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px;
 }
 
@@ -89,26 +180,50 @@
 .md-typeset .ndr-note { font-size: 0.7rem; color: var(--md-default-fg-color--light); max-width: 46em; margin-top: 0.2em; }
 .md-typeset ul.ndr-facts { list-style: none; margin: 1em 0 0.5em; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 0.5rem; }
 .md-typeset ul.ndr-facts li {
-  margin: 0; padding: 0.15em 0.65em; font-size: 0.68rem; border-radius: 999px;
-  border: 1px solid var(--md-default-fg-color--lightest); color: var(--md-default-fg-color--light);
+  margin: 0; padding: 0.15em 0.75em; font-size: 0.68rem; border-radius: 999px;
+  border: 1px solid var(--ndr-border); color: var(--md-default-fg-color--light);
 }
 .md-typeset ul.ndr-facts li::before { content: "\2713\00a0"; color: var(--md-accent-fg-color); font-weight: 700; }
 @media screen and (min-width: 60em) {
   .md-typeset h1#ndr-hero { font-size: 2.3rem; max-width: 20em; }
 }
 
-/* Cards (Material's grid cards): a quiet border that turns blue on hover */
+/* Cards (Material's grid cards): hairline border, rounded; hover lifts them with a soft shadow */
 .md-typeset .grid.cards > ul > li, .md-typeset .grid > .card {
-  border-radius: 0.5rem; border-color: var(--md-default-fg-color--lightest); transition: border-color 125ms, box-shadow 125ms;
+  border-radius: 0.6rem; border: 1px solid var(--ndr-border); transition: box-shadow 150ms, border-color 150ms;
 }
 .md-typeset .grid.cards > ul > li:hover, .md-typeset .grid > .card:hover {
-  border-color: var(--md-accent-fg-color); box-shadow: 0 0 0 1px var(--md-accent-fg-color--transparent);
+  border-color: var(--ndr-border); box-shadow: var(--ndr-elev-2);
 }
 .md-typeset .grid.cards > ul > li > hr { margin: 0.4em 0 0.6em; }
 
-/* Admonitions and code blocks: slightly rounder, to match the buttons and cards */
-.md-typeset .admonition, .md-typeset details { border-radius: 0.4rem; }
-.md-typeset pre > code { border-radius: 0.4rem; }
+/* Admonitions and code blocks: rounded like the cards */
+.md-typeset .admonition, .md-typeset details { border-radius: 0.5rem; }
+.md-typeset pre > code { border-radius: 0.5rem; }
+
+/* Informational boxes (note, info, tip, abstract) all use the one blue instead of the theme's mixed blue,
+   cyan and teal. Warning (amber), danger/failure (red) and success (green) keep their status colours. */
+.md-typeset .admonition:is(.note, .info, .tip, .abstract),
+.md-typeset details:is(.note, .info, .tip, .abstract) { border-color: var(--ndr-blue); }
+.md-typeset :is(.note, .info, .tip, .abstract) > :is(.admonition-title, summary) { background-color: var(--ndr-blue-tint); }
+.md-typeset :is(.note, .info, .tip, .abstract) > :is(.admonition-title, summary)::before { background-color: var(--ndr-blue); }
+.md-typeset :is(.note, .info, .tip, .abstract) > summary::after { color: var(--ndr-blue); }
+
+/* Tables: hairline grid, light grey header row */
+.md-typeset table:not([class]) { border: 1px solid var(--ndr-border); border-radius: 0.5rem; box-shadow: none; }
+.md-typeset table:not([class]) th { background-color: var(--ndr-surface); font-weight: 500; }
+.md-typeset table:not([class]) tbody tr:hover { background-color: var(--ndr-blue-tint); box-shadow: none; }
+
+/* Footer: a light grey band with grey text, as on most big sites; previous/next links stay readable */
+.md-footer { border-top: 1px solid var(--ndr-border); }
+.md-footer-meta a, .md-footer__link { color: var(--md-footer-fg-color--light); }
+.md-footer-meta a:hover, .md-footer__link:hover { color: var(--md-footer-fg-color); }
+[data-md-color-scheme="default"] .md-footer .md-social__link svg { fill: #5f6368; }
+
+/* Back-to-top pill and copy buttons: soft shadow, blue on hover */
+.md-top { box-shadow: var(--ndr-elev-1); }
+.md-top:hover { background-color: var(--ndr-blue); color: var(--ndr-on-blue); }
+.md-clipboard:hover, .md-clipboard:focus { color: var(--ndr-blue); }
 
 /* Wide tables scroll inside their own box on phones instead of squeezing the text */
 @media screen and (max-width: 44.984375em) {
@@ -133,10 +248,10 @@
 .md-typeset .ndr-yt__play img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .md-typeset .ndr-yt__badge {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0.55em 1.1em;
-  border-radius: 999px; background: rgba(4, 19, 52, 0.88); color: #fff; font-size: 0.75rem; font-weight: 700;
-  border: 1.5px solid #60a5fa; white-space: nowrap;
+  border-radius: 999px; background: rgba(4, 19, 52, 0.88); color: #fff; font-size: 0.75rem; font-weight: 500;
+  border: 1.5px solid #8ab4f8; white-space: nowrap;
 }
-.md-typeset .ndr-yt__badge::before { content: "\25B6\00a0"; color: #60a5fa; }
+.md-typeset .ndr-yt__badge::before { content: "\25B6\00a0"; color: #8ab4f8; }
 .md-typeset .ndr-yt__play:hover .ndr-yt__badge, .md-typeset .ndr-yt__play:focus-visible .ndr-yt__badge { background: #041334; }
 .md-typeset .ndr-yt__play:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
 .md-typeset .ndr-yt figcaption { font-size: 0.7rem; color: var(--md-default-fg-color--light); margin-top: 0.5em; text-align: left; max-width: none; }
