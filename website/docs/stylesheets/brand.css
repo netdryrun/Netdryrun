@@ -154,10 +154,35 @@ html { scrollbar-width: thin; scrollbar-color: #c8c8c8 transparent; }
 [data-md-color-scheme="slate"] ::-webkit-scrollbar-thumb { background: #4a4f58; background-clip: padding-box; }
 [data-md-color-scheme="slate"] ::-webkit-scrollbar-thumb:hover { background: #626873; background-clip: padding-box; }
 
+/* Sidebars: one state system only, greys and the text colour. The theme also turned a clicked or hovered link
+   blue (:focus/:hover) and coloured the current section and the current table-of-contents entry blue, so a click
+   showed blue first and then the grey pill. Every nav link now stays in the text colour in every state. */
+.md-nav__link:is([href], [for]):is(:hover, :focus, :active),
+.md-nav__item .md-nav__link--active, .md-nav--primary .md-nav__item--active > .md-nav__link,
+.md-nav--primary .md-nav__item--active > .md-nav__link:is(:hover, :focus) { color: var(--md-default-fg-color); }
+.md-nav__link:is([href], [for]):is(:hover, :focus) code { color: inherit; background-color: var(--md-code-bg-color); }
+.md-nav { -webkit-tap-highlight-color: transparent; }
+.md-nav__link.focus-visible, .md-nav__link:focus-visible { outline: 2px solid #9ca3af; outline-offset: 1px; }
+
+/* Section titles (Use it, Netdryrun, Guides, ...) and the "On this page" title: black and bold, not light grey */
+.md-nav__item--section > .md-nav__link, .md-nav__item--section > .md-nav__link[for],
+.md-nav--lifted > .md-nav__list > .md-nav__item > [for], .md-nav__title {
+  color: var(--md-default-fg-color); font-weight: 700;
+}
+
+/* Primary sidebar: hover = very light grey, current page = light grey pill. Section titles are not links on wide
+   screens, so they get no hover pill. */
 .md-sidebar--primary .md-nav__link { border-radius: 6px; padding: 0.15rem 0.45rem; margin-left: -0.45rem; margin-right: 0; }
-.md-sidebar--primary .md-nav__link:is(a, label):hover { background: #f0f0f0; color: var(--md-default-fg-color); }
+.md-sidebar--primary .md-nav__link:is(a, label):hover { background: #f0f0f0; }
+.md-sidebar--primary .md-nav__item--section > .md-nav__link:hover { background: transparent; }
 .md-sidebar--primary a.md-nav__link--active,
-.md-sidebar--primary a.md-nav__link--active:hover { background: #e6e6e6; color: var(--md-default-fg-color); font-weight: 600; }
+.md-sidebar--primary a.md-nav__link--active:is(:hover, :focus) { background: #e6e6e6; font-weight: 600; }
 [data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__link:is(a, label):hover { background: rgba(255, 255, 255, 0.06); }
+[data-md-color-scheme="slate"] .md-sidebar--primary .md-nav__item--section > .md-nav__link:hover { background: transparent; }
 [data-md-color-scheme="slate"] .md-sidebar--primary a.md-nav__link--active,
-[data-md-color-scheme="slate"] .md-sidebar--primary a.md-nav__link--active:hover { background: rgba(255, 255, 255, 0.11); }
+[data-md-color-scheme="slate"] .md-sidebar--primary a.md-nav__link--active:is(:hover, :focus) { background: rgba(255, 255, 255, 0.11); }
+[data-md-color-scheme="slate"] .md-nav__link.focus-visible,
+[data-md-color-scheme="slate"] .md-nav__link:focus-visible { outline-color: #6b7280; }
+
+/* Table of contents (right): the current heading is marked by weight, not by colour */
+.md-sidebar--secondary .md-nav__link--active { font-weight: 600; }
